@@ -10,6 +10,6 @@ Welcome to the ABC Restaurant Management System Wiki! This system is designed to
 - **Product & Category Management**
 
 ### Getting Started:
-- [Project Setup](https://github.com/your-repo/wiki/Project-Setup)
+- [Project Setup](https://github.com/baylethedread/ABC-Resturusnt-website/wiki/Project-Setup)
 - [How to Contribute](https://github.com/your-repo/wiki/Contributing)
 - [API Documentation](https://github.com/your-repo/wiki/API-Docs)
